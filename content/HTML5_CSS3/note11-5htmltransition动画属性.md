@@ -38,6 +38,7 @@ transition-duration: 1s;
 设置动画速度，单位为时间（秒或毫秒）
 >现在已经使用ease值来代替具体时间，相关请查看示例    
 ``` html
+transition-timing-function: linear;       /*匀速*/
 transition-timing-function: ease;         /*慢快慢*/
 transition-timing-function: ease-in;      /*慢-快(渐入)*/
 transition-timing-function: ease-out;     /*快-慢(渐出)*/
