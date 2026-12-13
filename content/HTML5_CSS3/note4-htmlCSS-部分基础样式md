@@ -20,6 +20,7 @@ created: 2026-09-25
             line-height: normal;        /* 行高 */
             vertical-align: text-top;   /* 垂直对齐：文本顶部 */
             word-spacing: normal;       /* 单词间距：默认 */
+            font-variant: normal;       /* 英文字母大小写转换*/
         }
 </style>
 ```
