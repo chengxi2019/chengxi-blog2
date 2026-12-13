@@ -1,7 +1,6 @@
 ---
-title: CSS 样式练习笔记
+title: CSS-部分基础样式
 created: 2026-09-25
-tag:
 ---
 
 >创建时间为推测  
@@ -28,7 +27,7 @@ tag:
 ```html
 <style>
         .ul{
-            list-style-type: square;    /* 列表标记：square方块 / disc圆点 / circle空心圆 */
+            list-style-type: square;    /* 列表标记：square方块 / disc圆点 / circle空心圆 decimal数字*/
             list-style-position: inside;/* 列表符号位置：inside向内 / outside向外 */
         }
 </style>
@@ -37,19 +36,20 @@ tag:
 ```html      
 <style>  
         .font{
-            font-family: sans-serif;    /* 字体族：sans-serif无衬线 */
+            font-family: sans-serif;    /* 字体族：可为具体样式，sans-serif无衬线 */
             font-size: large;           /* 字号 */
             font-style: italic;         /* 字体样式：italic斜体 / normal正常 */
-            font-weight: bolder;        /* 字重：bolder更粗 / bold加粗 */
+            font-weight: bolder;        /* 字重：bolder更粗 / bold加粗 也可为数值*/
         }
 </style>  
 ```
 ### 超链接
+严格按照顺序定义，否则会出错  
 ```html      
 <style>        
-        a:link{color:blue;}           /* 链接：未访问 */
-        a:visited{color: gray;}       /* 链接：已访问 */
         a:hover{text-decoration:line-through;}  /* 链接：鼠标悬停 */
+        a:link{color:blue;}           /* 链接：未访问 */
+        a:visited{color: gray;}       /* 链接：已访问 */        
         a:active{color: red;}         /* 链接：点击激活瞬间 */
 </style>
 ```

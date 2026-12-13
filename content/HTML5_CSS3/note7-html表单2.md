@@ -84,7 +84,22 @@ tags:
         <br> 示例提交按钮 <br>
         <input type="submit" name="submit1" > <br> 
 </form>
-
 ```
+### 补充一个下拉菜单：
+示例：  
+<select name="" id="">
+    <option value="123">6</option>
+    <option value="124">7</option>
+    <option value="125">8</option>
+    <option value="126">9</option>
+</select>
 
->week7所学
+``` html
+<select name="" id="">
+    <option value="123">6</option>
+    <option value="124">7</option>
+    <option value="125">8</option>
+    <option value="126">9</option>
+</select>
+```
+也就是：select中包含了option  
