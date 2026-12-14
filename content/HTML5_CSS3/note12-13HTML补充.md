@@ -1,8 +1,7 @@
 ---
-
+title: note12-13HTML补充
+created: 2026-12-14 09:13:53
 ---
-
-
 
 ### 选择器：
 ```
@@ -27,11 +26,11 @@ id选择器#
 :nth-child(n)，第n个子元素  
 :last-child，最后一个子元素  
 
-:hover  悬停
-:actice     点击
-:focus  获得焦点
 :link   默认
-:visited    已访问
+:visitd 已访问
+:hover  悬停
+:active     点击
+:focus  获得焦点
 
 ::before    元素前插入
 ::after     元素后插入

@@ -3,10 +3,6 @@ title: note9-html布局
 created: 2026-10-25 21:28:43
 tags:
 ---
-
-margin,float,padding,overflow
-# 布局综合
-
 ## 布局属性:
 
 ### margin外边距
@@ -14,6 +10,7 @@ margin,float,padding,overflow
 透明,允许与其他元素重叠  
 
 2个参数时分别控制:上下,左右  
+3个参数时分别控制上，左右，下  
 4个参数时分别控制:上,右,下,左(顺时针)  
 可设置为auto
 
@@ -30,6 +27,7 @@ margin: auto
 会使得盒子撑大  
 >与margin相同
 2个参数时分别控制:上下,左右  
+3个参数时分别控制上，左右，下  
 4个参数时分别控制:上,右,下,左(顺时针)  
 
 ``` html
@@ -65,3 +63,5 @@ overflow: clip;      /* 直接裁剪，不产生滚动容器 */
 注意!!!不要忘记算入上下左右*两边*的距离!
 当问"盒子大小时": width+左padding+右padding+左border+右border
 当问"元素大小时": 盒子大小+左margin+右margin
+
+### flex内容填充
