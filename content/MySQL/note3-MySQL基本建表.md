@@ -1,5 +1,5 @@
 ---
-title: note3.MySQL1
+title: note3-MySQL基本建表
 created: 2026-10-15 23:29:59
 tags:
     - sql
