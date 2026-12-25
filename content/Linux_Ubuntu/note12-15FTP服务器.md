@@ -10,19 +10,22 @@ tags:
 ### 创建FTP服务器
 严格按照步骤进行：
 
-- 检查vsftpd服务是否安装:  
-`apt list --installed | grep vsftpd`  
-`sudo systemctl status vsftpd`  
-`ps -ef | grep vsftpd`  
+- 检查vsftpd服务是否安装: 
+``` bash 
+apt list --installed | grep vsftpd
+sudo systemctl status vsftpd
+ps -ef | grep vsftpd
+```
 注意：使用`ps -ef`时可能会查到`grep --color=auto vsftpd`查询命令本身部分，这不是真正的`vdftpd`注意分辨  
 
 - 创建工作文件夹,并更改权限
-`sudo mkdir /srv/ftp`  
-`sudo mkdir /srv/ftp/upload`  
-`sudo mkdir /srv/ftp/download`  
-`sudo chmod 777 /srv/ftp/upload`  
-`sudo chmod 755 /srv/ftp/download`  
-
+``` bash
+sudo mkdir /srv/ftp
+sudo mkdir /srv/ftp/upload
+sudo mkdir /srv/ftp/download
+sudo chmod 777 /srv/ftp/upload
+sudo chmod 755 /srv/ftp/download
+```
 - 更改配置文件:  
 `sudo nano /etc/vsftpd.conf`,也可使用gedit打开`sudo gedit /etc/vsftpd.conf`  
 在配置文件末尾加上：   
@@ -35,7 +38,7 @@ pasv_max_port=50000
 ```
 
 - 添加FTP用户：
-`sudo useradd -d /srv/ftp ftpuser`如遇文件夹已存在提示
+`sudo useradd -d /srv/ftp ftpuser`如遇文件夹已存在提示将`-d`改为`-m`  
 `sudo passwd ftpuser`随后输入密码  
 
 - 重启服务：
